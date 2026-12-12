@@ -20,3 +20,4 @@
 .copy-toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,14px);background:#102235f2;color:#e5f7ff;border:1px solid #6ce7ee66;border-radius:8px;padding:9px 18px;font-size:12px;box-shadow:0 12px 36px #0009;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:40;white-space:nowrap}
 .copy-toast.show{opacity:1;transform:translate(-50%,0)}
 @media print{.copy-toast{display:none!important}}
+.brand img,.core img{object-fit:cover}.core img{box-shadow:0 0 24px #7f5cff44}
